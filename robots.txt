@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kannada.jgeneration.org/sitemap.xml
